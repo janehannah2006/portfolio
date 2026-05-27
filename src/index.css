@@ -1,0 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-zinc-50 text-zinc-900;
+  }
+}
+
+@layer components {
+  .nav-link {
+    @apply text-sm font-medium transition-all hover:font-bold hover:underline hover:underline-offset-4;
+  }
+}
+
